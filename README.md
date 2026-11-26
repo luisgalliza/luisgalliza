@@ -95,8 +95,8 @@ The project combines **Arduino, sensors, prototyping components, and digital sys
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=luisgalliza&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=000000&title_color=D100D1&icon_color=D100D1&text_color=FFFFFF&border_color=5A1A5A&ring_color=D100D1" alt="Luis Galliza GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisgalliza&layout=compact&hide_border=false&bg_color=000000&title_color=D100D1&text_color=FFFFFF&border_color=5A1A5A" alt="Most Used Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=luisgalliza&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="Luis Galliza GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisgalliza&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
 </p>
 
 ---
